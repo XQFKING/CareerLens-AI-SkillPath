@@ -1,0 +1,8 @@
+Example Student
+example@example.test
+TECHNICAL SKILLS
+Python, SQL, React, Git
+PROJECTS
+Built a dashboard for 50 fictional records.
+EDUCATION
+Bachelor of Computer Applications
